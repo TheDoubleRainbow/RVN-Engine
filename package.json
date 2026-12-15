@@ -27,5 +27,11 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "cross-spawn@6": "6.0.10",
+    "shell-quote@1": "1.8.4",
+    "form-data@2": "2.5.7",
+    "loader-utils@1": "1.4.2"
   }
 }
